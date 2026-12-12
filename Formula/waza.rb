@@ -3,8 +3,8 @@ class Waza < Formula
 
   desc "Agent that acts in Python, tests its own tools, and runs in an OS sandbox"
   homepage "https://jianbo27.github.io/waza/"
-  url "https://files.pythonhosted.org/packages/4f/82/0b1cd75543c02ffe16bce60c704d7973c797dfca82c1079d478cf2fe01f4/waza-0.0.0.2-py3-none-any.whl", using: :nounzip
-  sha256 "7d56785e9f9a90ab83facb191aa125004f5552801135e1fbc6d369a5c349a3db"
+  url "https://files.pythonhosted.org/packages/47/91/0c3553475b2b9fa7efaf940d1ad3c622a2ba771945bca673365024cf003c/waza-0.0.0.3-py3-none-any.whl", using: :nounzip
+  sha256 "7b20ab9d3c1783a0b124778c842c299cf26fe1c81aaf3eb27e548bd04dccd008"
   license "Apache-2.0"
 
   depends_on "python@3.12"
